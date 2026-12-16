@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class Ejercicio1 {
     public static void main(String[] args) {
-        String random = newrandom;
+       // Scanner random = new random;
         int cantNum = 0;
         Scanner teclado = new Scanner(System.in);
         do {
@@ -10,7 +10,7 @@ public class Ejercicio1 {
             cantNum = teclado.nextInt();
         } while (cantNum<5 || cantNum>15);
 
-        int numeros[cantNum]= ran;
+       // int numeros[cantNum]=;
 
 
     }

@@ -3,6 +3,7 @@ import java.util.Scanner;
 public class Ejercicio1 {
     public static void main(String[] args) {
        // Scanner random = new random;
+        int resto =0;
         int cantArray=0;
         int cantNum = 0;
         Scanner teclado = new Scanner(System.in);
@@ -11,8 +12,10 @@ public class Ejercicio1 {
             cantNum = teclado.nextInt();
         } while (cantNum<5 || cantNum>15);
         cantNum=cantArray;
-        String[] numeros;
-        for (int i = 1; i )
+        String[] numeros = {"1","2","3","4","5","6","7","8","9","10","11","12","13","14","15"};
+        for (int i = 0; i < numeros.length;i++){
+            numeros[i].
+        }
 
 
 

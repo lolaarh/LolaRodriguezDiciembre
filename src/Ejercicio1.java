@@ -12,6 +12,7 @@ public class Ejercicio1 {
         } while (cantNum<5 || cantNum>15);
         cantNum=cantArray;
         String[] numeros;
+        for (int i = 1; i )
 
 
 

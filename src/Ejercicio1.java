@@ -7,7 +7,7 @@ public class Ejercicio1 {
         int supMedia=0;
         int total=0;
         int media=0;
-        int menor=0;
+        int menor=10;
         int mayor=0;
         int impar=0;
         int par=0;
@@ -20,6 +20,11 @@ public class Ejercicio1 {
         } while (cantNum<5 || cantNum>15);
         cantNum=cantArray;
         int[] numeros = {1,2,3,4,5,6,7,8,9,10,11,12,13,14,15};
+        System.out.print("Números: ");
+        for (int i=0;i< numeros.length;i++){
+            System.out.print(numeros[i] + ", ");
+        }
+        System.out.println(" ");
         for (int i = 0; i < numeros.length;i++){
             resto= numeros[i]%2;
             if (resto==0){

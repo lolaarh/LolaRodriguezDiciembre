@@ -1,2 +1,17 @@
+import java.util.Scanner;
+
 public class Ejercicio1 {
+    public static void main(String[] args) {
+        String random = newrandom;
+        int cantNum = 0;
+        Scanner teclado = new Scanner(System.in);
+        do {
+            System.out.println("Introduzcz la cantidad de numeros que desea generar (entre 5 y 15 numeros)");
+            cantNum = teclado.nextInt();
+        } while (cantNum<5 || cantNum>15);
+
+        int numeros[cantNum]= ran;
+
+
+    }
 }
